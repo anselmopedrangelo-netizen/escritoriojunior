@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:59:50.377Z",
+  "generatedAt": "2026-12-28T05:40:07.373Z",
   "sources": [
     {
       "id": "contabeis",
@@ -18,6 +18,46 @@
     }
   ],
   "items": [
+    {
+      "title": "Tecban conecta cultura às decisões de negócio",
+      "link": "https://valor.globo.com/conteudo-de-marca/tecban/noticia/2026/12/28/tecban-conecta-cultura-as-decisoes-de-negocio.ghtml",
+      "date": "2026-12-28T03:00:00.000Z",
+      "summary": "A cultura pode ser o maior ativo estratégico de uma empresa, sobretudo no momento em que novas tecnologias, como a inteligência artificial, transformam a forma de trabalhar. Ela…",
+      "source": "valor",
+      "sourceName": "Valor Econômico"
+    },
+    {
+      "title": "Houthis e forças do governo iemenita trocam acusações sobre ataque no mercado de Taiz",
+      "link": "https://valor.globo.com/mundo/noticia/2026/12/27/houthis-e-foras-do-governo-iemenita-trocam-acusaes-sobre-ataque-no-mercado-de-taiz.ghtml",
+      "date": "2026-12-28T00:11:20.000Z",
+      "summary": "Pelo menos 18 pessoas morreram no Iêmen em um ataque que a emissora Al Masirah, controlada pelos houthis, afirmou neste domingo (27) ter sido um ataque saudita a um mercado na…",
+      "source": "valor",
+      "sourceName": "Valor Econômico"
+    },
+    {
+      "title": "EBC diz que é responsável apenas pela geração do sinal da cerimônia de posse do presidente",
+      "link": "https://valor.globo.com/brasil/noticia/2026/12/27/ebc-diz-que-e-responsavel-apenas-pela-geracao-do-sinal-da-cerimonia-de-posse-do-presidente.ghtml",
+      "date": "2026-12-27T23:25:15.000Z",
+      "summary": "A emissora Empresa Brasil de Comunicação (EBC) divulgou neste domingo (27) uma nota na qual afirma que é responsável pela geração e distribuição de sinal durante a cerimônia…",
+      "source": "valor",
+      "sourceName": "Valor Econômico"
+    },
+    {
+      "title": "Saicic vence eleição presidencial na Sérvia",
+      "link": "https://valor.globo.com/mundo/noticia/2026/12/27/saicic-vence-eleio-presidencial-na-srvia.ghtml",
+      "date": "2026-12-27T22:55:31.000Z",
+      "summary": "O sérvio Radomir Saicic venceu a corrida presidencial boicotada pelo principal partido da oposição e ofuscada pela explosão mortal em uma fábrica de munições no início de…",
+      "source": "valor",
+      "sourceName": "Valor Econômico"
+    },
+    {
+      "title": "Trump sinaliza que permitirá reforço de controle de exportações de chips de IA, mas afirma que não assinará lei",
+      "link": "https://valor.globo.com/mundo/noticia/2026/12/27/nao-vou-assinar-diz-trump-sobre-projeto-de-lei-que-reforca-controle-de-exportacao-de-chips-de-ia.ghtml",
+      "date": "2026-12-27T22:13:41.000Z",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, sinalizou que permitirá que a legislação que restringe a capacidade da China de acessar chips de inteligência artificial se torne…",
+      "source": "valor",
+      "sourceName": "Valor Econômico"
+    },
     {
       "title": "EUA pediram ao Irã negociações diretas, afirma alto funcionário iraniano",
       "link": "https://valor.globo.com/mundo/noticia/2026/12/27/eua-pediram-ao-ir-negociaes-diretas-afirma-alto-funcionrio-iraniano.ghtml",
@@ -39,46 +79,6 @@
       "link": "https://valor.globo.com/mundo/noticia/2026/12/27/democratas-e-republicanos-manifestam-preocupao-com-a-possibilidade-de-trump-atacar-cuba.ghtml",
       "date": "2026-12-27T19:55:20.000Z",
       "summary": "Parlamentares democratas e alguns republicanos manifestaram preocupação no fim de semana com a possibilidade de o presidente dos EUA, Donald Trump, tomar medidas militares contra…",
-      "source": "valor",
-      "sourceName": "Valor Econômico"
-    },
-    {
-      "title": "Atleta brasileira de futebol de areia detida na Rússia é devolvida ao Brasil",
-      "link": "https://valor.globo.com/brasil/noticia/2026/12/27/atleta-brasileira-de-futebol-de-areia-detida-na-russia-e-devolvida-ao-brasil.ghtml",
-      "date": "2026-12-27T18:56:08.000Z",
-      "summary": "A atleta brasileira de futebol de areia Letícia Villar e outros cinco cidadãos brasileiros que estavam detidos na Rússia chegaram a Brasília na manhã deste domingo (27). Um…",
-      "source": "valor",
-      "sourceName": "Valor Econômico"
-    },
-    {
-      "title": "Correios enfrentam desafio com pessoal e agências um ano após reestruturação",
-      "link": "https://valor.globo.com/brasil/noticia/2026/12/27/correios-enfrentam-desafio-com-pessoal-e-agncias-um-ano-aps-reestruturao.ghtml",
-      "date": "2026-12-27T18:30:07.000Z",
-      "summary": "Um ano após o pontapé inicial em seu plano de recuperação, os Correios conseguiram um fôlego de curto prazo para reequilibrar o caixa, mas a empresa enfrenta o desafio de avançar…",
-      "source": "valor",
-      "sourceName": "Valor Econômico"
-    },
-    {
-      "title": "Chile vai rever acordo entre Anglo American e Codelco após vazamentos em mina",
-      "link": "https://valor.globo.com/empresas/noticia/2026/12/27/chile-vai-rever-acordo-entre-anglo-american-e-codelco-apos-vazamentos-em-mina.ghtml",
-      "date": "2026-12-27T17:58:21.000Z",
-      "summary": "As autoridades chilenas irão rever um acordo de integração de uma mina de cobre entre a Anglo American e a estatal Codelco, após uma crise ambiental que contaminou os cursos…",
-      "source": "valor",
-      "sourceName": "Valor Econômico"
-    },
-    {
-      "title": "Trump busca proibir somalis de enviar dinheiro dos EUA para Somália",
-      "link": "https://valor.globo.com/mundo/noticia/2026/12/27/trump-busca-proibir-somalis-de-enviar-dinheiro-dos-eua-para-somlia.ghtml",
-      "date": "2026-12-27T17:33:27.000Z",
-      "summary": "O presidente dos Estados Unidos, Donald Trump, publicou neste domingo que emitiria, em breve, uma ordem executiva para proibir transferências de dinheiro dos EUA para a Somália,…",
-      "source": "valor",
-      "sourceName": "Valor Econômico"
-    },
-    {
-      "title": "Haiti exclui ex-presidente da lista de candidatos para eleição presidencial de 2027",
-      "link": "https://valor.globo.com/mundo/noticia/2026/12/27/haiti-exclui-ex-presidente-da-lista-de-candidatos-para-eleicao-presidencial-de-2027.ghtml",
-      "date": "2026-12-27T17:24:25.000Z",
-      "summary": "O conselho eleitoral do Haiti excluiu o ex-presidente Michel Martelly e outras figuras proeminentes da lista de candidatos para a eleição presidencial do próximo ano, enquanto o…",
       "source": "valor",
       "sourceName": "Valor Econômico"
     },
